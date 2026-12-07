@@ -1,0 +1,536 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Resume - Skills</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+/* SKILLS PAGE DESIGN */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* Skill Cards */
+
+.skill-card {
+    background: white;
+    padding: 28px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Skill Progress */
+
+.skill-item {
+    margin: 22px 0;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.skill-bar {
+    height: 11px;
+    background: var(--pink-light);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.skill-bar span {
+    display: block;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        var(--pink),
+        var(--rose)
+    );
+    border-radius: 20px;
+    animation: skillAnimation 1.5s ease;
+}
+
+@keyframes skillAnimation {
+
+    from {
+        width: 0;
+    }
+
+}
+
+/* Digital Application Icons */
+
+.applications {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.app-box {
+    background: var(--pink-light);
+    padding: 22px 10px;
+    border-radius: 18px;
+    text-align: center;
+    transition: 0.4s;
+    animation: floating 3s ease-in-out infinite;
+}
+
+.app-box:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.app-box:nth-child(3) {
+    animation-delay: 0.8s;
+}
+
+.app-box:nth-child(4) {
+    animation-delay: 1.2s;
+}
+
+.app-box:hover {
+    transform: scale(1.08);
+    background: #efd0d0;
+}
+
+.app-box img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.app-box h4 {
+    margin: 0;
+    color: var(--brown);
+}
+
+.app-box p {
+    font-size: 0.8rem;
+    margin: 4px 0;
+    color: #8c756c;
+}
+
+/* Floating Animation */
+
+@keyframes floating {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-9px);
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width: 760px) {
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header class="site-header">
+
+        <div class="nav-wrap">
+
+            <a href="index.html" class="brand">
+                My <span>Resume</span>
+            </a>
+
+            <nav>
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Me</a>
+
+                <a href="education.html">Education</a>
+
+                <a href="experience.html">Experience</a>
+
+                <a href="skills.html" class="active">Skills</a>
+
+                <a href="gallery.html">Gallery</a>
+
+                <a href="contact.html">Contact Me</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- SKILLS CONTENT -->
+
+    <main>
+
+        <div class="page-heading reveal">
+
+            <span class="eyebrow">
+                My Abilities & Strengths
+            </span>
+
+            <h1>My Skills</h1>
+
+            <p>
+                Skills that I have developed
+                through learning and experience
+            </p>
+
+        </div>
+
+
+        <div class="skills-container">
+
+
+            <!-- PERSONAL SKILLS -->
+
+            <section class="skill-card reveal">
+
+                <h2 style="font-family:'Playfair Display',serif;
+                           color:var(--brown-dark)">
+
+                    Personal Skills
+
+                </h2>
+
+                <p>
+                    My personal abilities and strengths.
+                </p>
+
+
+                <!-- Communication -->
+
+                <div class="skill-item">
+
+                    <div class="skill-info">
+
+                        <span>Communication</span>
+
+                        <span>85%</span>
+
+                    </div>
+
+                    <div class="skill-bar">
+
+                        <span style="width:85%"></span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Teamwork -->
+
+                <div class="skill-item">
+
+                    <div class="skill-info">
+
+                        <span>Teamwork</span>
+
+                        <span>90%</span>
+
+                    </div>
+
+                    <div class="skill-bar">
+
+                        <span style="width:90%"></span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Time Management -->
+
+                <div class="skill-item">
+
+                    <div class="skill-info">
+
+                        <span>Time Management</span>
+
+                        <span>80%</span>
+
+                    </div>
+
+                    <div class="skill-bar">
+
+                        <span style="width:80%"></span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Leadership -->
+
+                <div class="skill-item">
+
+                    <div class="skill-info">
+
+                        <span>Leadership</span>
+
+                        <span>75%</span>
+
+                    </div>
+
+                    <div class="skill-bar">
+
+                        <span style="width:75%"></span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Responsibility -->
+
+                <div class="skill-item">
+
+                    <div class="skill-info">
+
+                        <span>Responsibility</span>
+
+                        <span>85%</span>
+
+                    </div>
+
+                    <div class="skill-bar">
+
+                        <span style="width:85%"></span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- DIGITAL SKILLS -->
+
+            <section class="skill-card reveal">
+
+                <h2 style="font-family:'Playfair Display',serif;
+                           color:var(--brown-dark)">
+
+                    Digital Skills
+
+                </h2>
+
+                <p>
+                    Software and applications
+                    that I am familiar with.
+                </p>
+
+
+                <div class="applications">
+
+
+                    <!-- MICROSOFT WORD -->
+
+                    <div class="app-box">
+
+                        <img
+                            src="word.png"
+                            alt="Microsoft Word icon">
+
+                        <h4>Word</h4>
+
+                        <p>Document Preparation</p>
+
+                    </div>
+
+
+                    <!-- POWERPOINT -->
+
+                    <div class="app-box">
+
+                        <img
+                            src="powerpoint.png"
+                            alt="Microsoft PowerPoint icon">
+
+                        <h4>PowerPoint</h4>
+
+                        <p>Presentation Design</p>
+
+                    </div>
+
+
+                    <!-- EXCEL -->
+
+                    <div class="app-box">
+
+                        <img
+                            src="excel.png"
+                            alt="Microsoft Excel icon">
+
+                        <h4>Excel</h4>
+
+                        <p>Basic Spreadsheet</p>
+
+                    </div>
+
+
+                    <!-- CANVA -->
+
+                    <div class="app-box">
+
+                        <img
+                            src="canva.png"
+                            alt="Canva icon">
+
+                        <h4>Canva</h4>
+
+                        <p>Creative Designing</p>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- OTHER SKILLS -->
+
+        <div class="page-heading"
+             style="margin-top:55px">
+
+            <span class="eyebrow">
+                More About My Abilities
+            </span>
+
+            <h1>Other Skills</h1>
+
+        </div>
+
+
+        <div class="grid">
+
+            <section class="card reveal">
+
+                <h3>✎ Basic HTML & CSS</h3>
+
+                <p>
+
+                    Understanding basic website
+                    development using HTML and CSS
+                    to create simple web pages.
+
+                </p>
+
+            </section>
+
+
+            <section class="card reveal">
+
+                <h3>♫ Musical Skills</h3>
+
+                <p>
+
+                    Basic music knowledge,
+                    alto saxophone performance
+                    and marching band participation.
+
+                </p>
+
+            </section>
+
+	    <section class="card reveal">
+
+                <h3>☕ Barista Skills</h3>
+
+                <p>
+		   I've learn a basic knowledge on how to make a coffee and various drink.
+                </p>
+
+            </section>
+
+	    <section class="card reveal">
+
+                <h3>Information Management Skills</h3>
+
+                <p>
+		   I've learn more knowledge about record management, cataloguing, data entry, and filing and decomumentation.
+                </p>
+
+            </section>
+
+
+        </div>
+
+
+        <!-- QUOTE -->
+
+        <section class="card reveal"
+                 style="margin-top:35px;
+                        text-align:center;
+                        background:var(--pink-light)">
+
+            <h3>Keep Improving ♡</h3>
+
+            <p>
+
+                <em>
+                    "Your skills are your tools.
+                    Keep learning, practising
+                    and growing every day."
+                </em>
+
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        © <span id="year"></span>
+        My Resume Website · Aiman Nafisah ♡
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

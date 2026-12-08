@@ -922,32 +922,36 @@ footer {
 }
 
 
-/* =====================================
-   ORDERED LIST - RESPONSIBILITIES
-===================================== */
+/* =========================
+   ORDERED LIST DESIGN
+========================= */
 
-ol.info-list {
-    padding-left: 25px;
-    margin-top: 10px;
+.ordered-list {
+    list-style-type: decimal;
+    padding-left: 28px;
+    margin-top: 12px;
 }
 
-ol.info-list li {
-    padding: 5px 0 5px 5px;
+.ordered-list li {
+    padding: 7px 8px;
+    padding-left: 5px;
+    margin-bottom: 5px;
     line-height: 1.7;
 }
 
-ol.info-list li::marker {
+.ordered-list li::marker {
     color: var(--rose);
     font-weight: 700;
 }
 
-/* UNORDERED LIST - SKILLS & ACTIVITIES */
+/* UNORDERED LIST DESIGN */
 
-ul.info-list {
-    padding-left: 20px;
+.info-list:not(.ordered-list) {
+    padding-left: 22px;
+    margin-top: 12px;
 }
 
-ul.info-list li {
-    padding: 5px 0;
+.info-list:not(.ordered-list) li {
+    padding: 6px 4px;
     line-height: 1.7;
 }

@@ -1036,3 +1036,32 @@ footer {
     line-height: 1.7;
 }
 
+
+/* =========================
+   STAR CUSTOM MARKER
+========================= */
+
+.custom-marker {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 15px;
+}
+
+.custom-marker li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+/* STAR MARKER */
+.netball-marker li::before,
+.band-marker li::before {
+    content: "★";
+    position: absolute;
+    left: 0;
+    top: 1px;
+    color: var(--rose);
+    font-size: 15px;
+    font-weight: bold;
+}

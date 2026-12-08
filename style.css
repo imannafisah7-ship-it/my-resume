@@ -921,7 +921,10 @@ footer {
     }
 }
 
-/* ORDERED LIST - WORK RESPONSIBILITIES */
+
+/* =====================================
+   ORDERED LIST - RESPONSIBILITIES
+===================================== */
 
 ol.info-list {
     padding-left: 25px;
@@ -938,3 +941,13 @@ ol.info-list li::marker {
     font-weight: 700;
 }
 
+/* UNORDERED LIST - SKILLS & ACTIVITIES */
+
+ul.info-list {
+    padding-left: 20px;
+}
+
+ul.info-list li {
+    padding: 5px 0;
+    line-height: 1.7;
+}

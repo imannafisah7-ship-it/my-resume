@@ -920,3 +920,21 @@ footer {
         font-size: 0.58rem;
     }
 }
+
+/* ORDERED LIST - WORK RESPONSIBILITIES */
+
+ol.info-list {
+    padding-left: 25px;
+    margin-top: 10px;
+}
+
+ol.info-list li {
+    padding: 5px 0 5px 5px;
+    line-height: 1.7;
+}
+
+ol.info-list li::marker {
+    color: var(--rose);
+    font-weight: 700;
+}
+

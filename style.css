@@ -955,3 +955,84 @@ footer {
     padding: 6px 4px;
     line-height: 1.7;
 }
+
+/* =========================
+   ORDERED LIST DESIGN
+========================= */
+
+.ordered-list {
+    list-style-type: decimal;
+    padding-left: 28px;
+    margin-top: 12px;
+}
+
+.ordered-list li {
+    padding: 7px 8px 7px 5px;
+    margin-bottom: 5px;
+    line-height: 1.7;
+}
+
+.ordered-list li::marker {
+    color: var(--rose);
+    font-weight: 700;
+}
+
+
+/* =========================
+   CUSTOM MARKER - CO-CURRICULAR
+========================= */
+
+.custom-marker {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 15px;
+}
+
+.custom-marker li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+
+/* NETBALL - STAR MARKER */
+
+.netball-marker li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: var(--rose);
+    font-size: 17px;
+    font-weight: bold;
+}
+
+
+/* MARCHING BAND - MUSIC MARKER */
+
+.band-marker li::before {
+    content: "♫";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: var(--rose);
+    font-size: 17px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   NORMAL BULLET LIST
+========================= */
+
+.info-list:not(.ordered-list):not(.custom-marker) {
+    padding-left: 22px;
+    margin-top: 12px;
+}
+
+.info-list:not(.ordered-list):not(.custom-marker) li {
+    padding: 6px 4px;
+    line-height: 1.7;
+}
+
